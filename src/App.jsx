@@ -1,10 +1,12 @@
 import { useState } from "react";
 
+const API_KEY = import.meta.env.VITE_API_KEY;
+
 export default function App() {
   const [city, setCity] = useState("");
   const [weather, setWeather] = useState(null);
 
-  const API_KEY = "58d99aacca62db689a360a32b7fd162c"; // 👉 get from https://openweathermap.org/api
+   // 👉 get from https://openweathermap.org/api
 
   const getWeather = async () => {
     if (!city) return;
